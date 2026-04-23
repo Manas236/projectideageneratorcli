@@ -1,0 +1,75 @@
+{
+  "version": 9,
+  "files": {
+    "cli.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "generator.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "ideas.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "storage.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "data_sources.py": {
+      "name": "data_sources.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py"
+      ],
+      "failures": 1
+    },
+    "exporter.py": {
+      "name": "exporter.py",
+      "module": "utils",
+      "status": "skipped",
+      "dependencies": [
+        "ideas.py",
+        "storage.py",
+        "config.py"
+      ],
+      "failures": 2
+    },
+    "validator.py": {
+      "name": "validator.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [
+        "config.py"
+      ],
+      "failures": 1
+    },
+    "data_manager.py": {
+      "name": "data_manager.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "config.py",
+        "data_sources.py"
+      ],
+      "failures": 2
+    }
+  },
+  "last_updated": "2026-04-23T14:03:21.472689"
+}
